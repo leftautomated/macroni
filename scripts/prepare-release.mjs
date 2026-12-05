@@ -67,7 +67,7 @@ requireValue(tag, 'tag argument')
 requireValue(notesPath, 'release notes path argument')
 requireValue(sourceSha, 'source SHA argument')
 requireValue(repository, 'GITHUB_REPOSITORY')
-if (repository !== 'leftautomated/macroni-releases') {
+if (repository !== 'leftautomated/macroni') {
   fail(`refusing to prepare a release in "${repository}".`)
 }
 

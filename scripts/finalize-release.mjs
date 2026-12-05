@@ -89,7 +89,7 @@ async function findRelease(owner, repo, tag) {
 
 requireValue(tag, 'tag argument')
 requireValue(repository, 'GITHUB_REPOSITORY')
-if (repository !== 'leftautomated/macroni-releases') {
+if (repository !== 'leftautomated/macroni') {
   fail(`refusing to finalize a release in "${repository}".`)
 }
 

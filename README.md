@@ -1,9 +1,36 @@
 # Macroni
 
+**Macroni is a no-code desktop macro recorder for mouse and keyboard automation.**
+Record a repetitive desktop task, review its inputs on a visual timeline, and
+replay it without writing a script. On supported platforms, build visual macros
+that respond to on-screen text, images or colors.
+
+[Download Macroni](https://www.macroni.app/download) ·
+[Learn how it works](https://www.macroni.app/learn) ·
+[Changelog](https://www.macroni.app/changelog)
+
+## Platforms
+
+| Platform | Supported use |
+| --- | --- |
+| macOS 13+ (Intel and Apple silicon) | Desktop input recording and playback; screen-aware features on supported releases |
+| Windows 11 x64 | Desktop input recording and playback; screen-aware features on supported releases |
+| Linux x64 (X11) | Input recording and playback; no screen video or OCR |
+
+Macroni is a desktop beta. Recording and playback are local to your device.
+Read about [privacy and recording](https://www.macroni.app/privacy).
+
+## Learn Macroni
+
+- [Record and replay a mouse and keyboard macro](https://www.macroni.app/guides/record-and-replay)
+- [Build screen-aware desktop automation](https://www.macroni.app/screen-aware-automation)
+- [Use OCR text conditions](https://www.macroni.app/guides/ocr-automation)
+- [Compare TinyTask, AutoHotkey and Keyboard Maestro](https://www.macroni.app/learn)
+
+## Signed releases
+
 This repository hosts signed desktop releases and update metadata for Macroni.
-
 Download the latest version from [Releases](https://github.com/leftautomated/macroni/releases/latest).
-
 The application source is maintained privately.
 
 ## Release contract

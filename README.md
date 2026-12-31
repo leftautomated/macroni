@@ -2,7 +2,7 @@
 
 **Macroni is a no-code desktop macro recorder for mouse and keyboard automation.**
 Record a repetitive desktop task, review its inputs on a visual timeline, and
-replay it without writing a script. On supported platforms, build visual macros
+replay it without writing a script. On macOS, build visual macros
 that respond to on-screen text, images or colors.
 
 [Download Macroni](https://www.macroni.app/download) ·
@@ -13,9 +13,9 @@ that respond to on-screen text, images or colors.
 
 | Platform | Supported use |
 | --- | --- |
-| macOS 13+ (Intel and Apple silicon) | Desktop input recording and playback; screen-aware features on supported releases |
-| Windows 11 x64 | Desktop input recording and playback; screen-aware features on supported releases |
-| Linux x64 (X11) | Input recording and playback; no screen video or OCR |
+| macOS 13+ (Intel and Apple silicon) | Input recording and replay, screen video, and live text, image and color triggers |
+| Windows 11 x64 | Input recording and replay, screen video, and optional OCR for saved recordings |
+| Linux x64 (X11) | Input recording and replay only. Available as an AppImage or .deb package |
 
 Macroni is a desktop beta. Recording and playback are local to your device.
 Read about [privacy and recording](https://www.macroni.app/privacy).
@@ -23,8 +23,9 @@ Read about [privacy and recording](https://www.macroni.app/privacy).
 ## Learn Macroni
 
 - [Record and replay a mouse and keyboard macro](https://www.macroni.app/guides/record-and-replay)
-- [Build screen-aware desktop automation](https://www.macroni.app/screen-aware-automation)
-- [Use OCR text conditions](https://www.macroni.app/guides/ocr-automation)
+- [Watch Studio attach a recorded click to “Export finished”](https://www.macroni.app/guides/ocr-automation#demo)
+- [Watch Studio connect two screen-aware rules](https://www.macroni.app/screen-aware-automation#demo)
+- [Check Linux X11 support and choose an installer](https://www.macroni.app/macro-recorder/linux)
 - [Compare TinyTask, AutoHotkey and Keyboard Maestro](https://www.macroni.app/learn)
 
 ## Signed releases

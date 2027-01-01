@@ -20,6 +20,26 @@ that respond to on-screen text, images or colors.
 Macroni is a desktop beta. Recording and playback are local to your device.
 Read about [privacy and recording](https://www.macroni.app/privacy).
 
+## Install on Mac with Homebrew
+
+Macroni runs on macOS 13 or later. This repository also serves as
+[LeftAutomated’s Homebrew tap](https://docs.brew.sh/Taps). Homebrew picks
+the Apple silicon or Intel disk image and checks its SHA-256 digest.
+
+For a fresh installation, review the [cask](Casks/macroni.rb), then add this
+repository and install Macroni. If you already installed Macroni from a disk
+image, use Settings → Updates in the app to keep that copy current.
+
+```sh
+brew tap leftautomated/macroni https://github.com/leftautomated/macroni.git
+brew install --cask leftautomated/macroni/macroni
+```
+
+If Homebrew asks for trust, review the cask first. To trust only this cask,
+run `brew trust --cask leftautomated/macroni/macroni` and repeat the install
+command. Open Macroni from Applications and follow the
+[Mac permissions guide](https://www.macroni.app/macro-recorder/mac).
+
 ## Learn Macroni
 
 - [Compare desktop recording features and keyboard shortcuts](https://www.macroni.app/macro-recorder#which-features-work-on-each-platform)
@@ -70,3 +90,13 @@ private source deploy key is read-only. GitHub Actions dependencies are pinned
 to full commit SHAs, and no signing secret is copied to the website, Vercel, or
 Convex. The separate promotion environment contains only the release-ingestion
 token and URL.
+
+## Maintaining the Homebrew cask
+
+After promoting a release, run `node scripts/update-homebrew.mjs --write`
+with Node.js 22 or later. This downloads both Mac disk images from the latest
+immutable release and checks their lengths and SHA-256 digests against GitHub.
+Run `node scripts/update-homebrew.mjs --check` and
+`node --test scripts/update-homebrew.test.mjs`. Review the version, minimum
+macOS requirement, app name and both hashes, then commit the updated
+`Casks/macroni.rb`. The script never pushes or publishes a release.

@@ -1,9 +1,11 @@
 # Macroni
 
-**Macroni is a no-code desktop macro recorder for mouse and keyboard automation.**
-Record a repetitive desktop task, review its inputs on a visual timeline, and
-replay it without writing a script. On macOS, build visual macros
-that respond to on-screen text, images or colors.
+**Macroni is a no-code mouse and keyboard macro recorder for Mac, Windows and Linux X11.**
+Record clicks, scrolling and keystrokes, edit the timeline in Studio and
+replay the sequence from the toolbar. For repeated clicks at a fixed rate,
+use the built-in [auto clicker](https://www.macroni.app/auto-clicker).
+On macOS you can also [wait for a message to appear](https://www.macroni.app/guides/ocr-automation)
+before clicking.
 
 [Download Macroni](https://www.macroni.app/download) ·
 [Learn how it works](https://www.macroni.app/learn) ·
@@ -17,8 +19,30 @@ that respond to on-screen text, images or colors.
 | Windows 11 x64 | Input recording and replay, screen video, and optional OCR for saved recordings |
 | Linux x64 (X11) | Input recording and replay only. Available as an AppImage or .deb package |
 
-Macroni is a desktop beta. Recording and playback are local to your device.
-Read about [privacy and recording](https://www.macroni.app/privacy).
+Macroni is a proprietary desktop beta. Linux requires an X11 session.
+On Mac, setup requires Accessibility and Screen Recording permissions even
+when video is off. Recording and replay run locally. The app checks for updates
+at startup. [How recording, OCR and sharing use your data](https://www.macroni.app/privacy).
+
+## Try a recording
+
+Open the [typing exercise](https://www.macroni.app/guides/record-and-replay#test-a-recording)
+or [save the standalone HTML file](https://www.macroni.app/demos/macroni-replay-check.html)
+and open it in a browser. Use a scratch window and keep it in place.
+
+1. Start recording on the toolbar. Click the empty field, type `test` and click **Check text**.
+2. Wait three seconds and stop recording. The field should be empty again.
+3. Play the recording. Stop as soon as the counter reaches two or if a click misses.
+
+In [our Microsoft Edge test](https://www.macroni.app/guides/record-and-replay#did-the-recording-work-in-a-browser),
+the signed Windows app repeated both clicks and the word `test` with the
+HTML file open offline. The Windows Server 2025 host remained online.
+
+We also tested this sequence in native practice windows with v0.1.17 on Apple
+silicon and Intel Macs, Windows Server 2025 and Ubuntu 22.04 with X11.
+We made a separate recording on each virtual desktop. These tests used
+synthetic input and fixed window positions.
+[Compare results and inspect event logs](https://www.macroni.app/macro-recorder#how-we-tested-keyboard-and-mouse-replay).
 
 ## Install on Mac with Homebrew
 

@@ -46,12 +46,27 @@ Each desktop replayed its own shortcuts to copy a new order number.
 
 ## Try a recording
 
+![Macroni toolbar above the Studio timeline showing click and key markers on Linux X11](https://www.macroni.app/demos/linux-x11-studio-018.png)
+
+This is the signed v0.1.18 AppImage on Ubuntu X11. The yellow marks
+show clicks and the blue marks show keys. The toolbar controls desktop
+playback. Studio’s loop control applies to the video preview.
+
+| v0.1.18 action | Mac | Windows and Linux X11 |
+| --- | --- | --- |
+| Start or stop recording | Command + Shift + R | Ctrl + Shift + R |
+| Start or stop replay | Command + R | Ctrl + R |
+
+If another app handles a shortcut, use the toolbar. A click on Stop can
+be recorded, so leave the toolbar in place. Playback repeats until you stop
+it. [See what the practice window received on each pass](https://www.macroni.app/guides/record-and-replay#how-do-i-stop-playback).
+
 Open the [typing exercise](https://www.macroni.app/guides/record-and-replay#test-a-recording)
 or [save the standalone HTML file](https://www.macroni.app/demos/macroni-replay-check.html)
 and open it in a browser. Use a scratch window and keep it in place.
 
-1. Start recording on the toolbar. Click the empty field, type `test` and click **Check text**.
-2. Wait three seconds and stop recording. The field should be empty again.
+1. Start recording. Click the empty field, type `test` and click **Check text**.
+2. Wait three seconds and use the recording shortcut to stop. The field should be empty again.
 3. Play the recording. Stop as soon as the counter reaches two or if a click misses.
 
 Check that both recording and playback are off before switching windows.

@@ -76,7 +76,7 @@ unrelated button under the pointer.
 In our [v0.1.18 replay tests](checks/v0.1.18/README.md), the Windows app
 repeated the two clicks and the word `test` in Microsoft Edge with the
 browser context offline. The guide includes results for both Mac builds
-and both Linux packages, plus a Linux auto clicker restart failure.
+and both Linux packages, plus three Linux auto clicker restart tests.
 
 ## Install on Mac with Homebrew
 

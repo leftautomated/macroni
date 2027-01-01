@@ -1,0 +1,81 @@
+{
+  "asset": "macroni-v0.1.18-linux-x64.AppImage",
+  "sha256": "a28bfc0c80dd7777a9e7d51e2681c5a1a089a67c13a49157c40deef330526850",
+  "os": "Ubuntu 22.04 x64",
+  "display": "Xvfb",
+  "button": "left",
+  "clicks_per_second": 1,
+  "quiet_seconds_required": 5,
+  "planned_click_counts": [
+    4,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "runs": [
+    {
+      "start_press_ms": 8,
+      "received_events": 8,
+      "stop_press_ms": 6193,
+      "observation_end_ms": 11771,
+      "commands_so_far": [
+        "start_clicker",
+        "stop_clicker"
+      ]
+    },
+    {
+      "start_press_ms": 12083,
+      "received_events": 0
+    }
+  ],
+  "target_events_from_start_ms": [
+    [
+      "press",
+      1,
+      3016
+    ],
+    [
+      "release",
+      1,
+      3027
+    ],
+    [
+      "press",
+      1,
+      4019
+    ],
+    [
+      "release",
+      1,
+      4030
+    ],
+    [
+      "press",
+      1,
+      5022
+    ],
+    [
+      "release",
+      1,
+      5022
+    ],
+    [
+      "press",
+      1,
+      6016
+    ],
+    [
+      "release",
+      1,
+      6026
+    ]
+  ],
+  "result": "failed",
+  "commands": [
+    "start_clicker",
+    "stop_clicker"
+  ],
+  "end_ms": 19088
+}

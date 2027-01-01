@@ -85,13 +85,26 @@ Macroni checks for updates at startup. See [privacy and data handling](https://w
 
 ## Linux AppImage auto clicker
 
-After replay we selected one left click per second on a separate target.
-In the [first attempt](linux-appimage-attempt-1.json) the target received
-four clicks and stayed at four for five seconds after Stop. The toolbar
-still showed **Stop clicking**. A second press at the same location
-produced no additional clicks in seven seconds. We expected two.
+The clicker restarted in **one of three tests** of the signed AppImage on
+Ubuntu 22.04 x64 with Xvfb. Each test started in a fresh profile. We
+recorded and replayed a macro, then set the clicker to one left click per
+second over a separate target. The first four clicks arrived in all three
+tests. We pressed Stop, moved the pointer back to the target and saw no more
+clicks for five seconds.
 
-In a [fresh attempt with the same build](linux-appimage-attempt-2.json),
-the target received four clicks, then two more. Each count held for five
-seconds after Stop. We don't know why the first restart failed or how
-often it happens. Check the toolbar and test with a harmless target before use.
+| Test | What happened when we pressed the same control again |
+| --- | --- |
+| [First](linux-appimage-attempt-1.json) | The toolbar still showed **Stop clicking**. No additional clicks arrived in seven seconds. |
+| [Second](linux-appimage-attempt-2.json) | Two more clicks arrived. The count held at six for five seconds after the next stop. |
+| [Third](linux-appimage-attempt-3.json) | **Stop clicking** and **Clicking now** remained visible. The log contained one completed Start and one completed Stop. There was no second Start and no additional click in seven seconds. |
+
+[Watch the third test](linux-appimage-attempt-3.mp4). We planned six runs
+in the same session and ended the test when the second run failed. At
+about 33 seconds, the pointer returns to the control and the counter
+stays at four.
+
+Wait for **Start clicking** to return before attempting another run.
+Use a [practice counter](https://www.macroni.app/auto-clicker#count-test-clicks)
+first. If the toolbar and counter disagree, keep the pointer over a harmless
+area and quit the app. These tests do not establish a failure rate on
+physical desktops or explain what happens on other operating systems.

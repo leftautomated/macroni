@@ -3,7 +3,7 @@
 **Macroni is a no-code mouse and keyboard macro recorder for Mac, Windows and Linux X11.**
 The public beta is free to use with no account required. Future pricing may change.
 
-Record clicks, scrolling and keystrokes, edit the timeline in Studio and
+Record clicks, scrolling and keystrokes, review the timeline in Studio and
 replay the sequence from the toolbar. For repeated clicks at a fixed rate,
 use the built-in [auto clicker](https://www.macroni.app/auto-clicker).
 On macOS you can also [wait for a message to appear](https://www.macroni.app/guides/ocr-automation)
@@ -12,6 +12,10 @@ before clicking.
 [Download Macroni](https://www.macroni.app/download) ·
 [Learn how it works](https://www.macroni.app/learn) ·
 [Changelog](https://www.macroni.app/changelog)
+
+**Recorded an unwanted action?** Record a clean take before replaying.
+In our [Linux AppImage trim test](https://www.macroni.app/guides/record-and-replay#does-trimming-prevent-an-unwanted-click),
+Ctrl+R replayed a click beyond the saved end of the v0.1.18 Studio timeline.
 
 **Using v0.1.17?** Update to [v0.1.18](https://github.com/leftautomated/macroni/releases/tag/v0.1.18)
 or later before replaying a recording. In v0.1.17, replaying the shortcut

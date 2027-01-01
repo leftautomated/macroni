@@ -6,6 +6,22 @@ disposable desktops. We used a separate recording per machine, kept the
 target in the same position and used synthetic values.
 The reports include SHA-256 hashes for comparison with the release assets.
 
+## A click outside the Studio trim still ran
+
+In a separate Linux AppImage test on Ubuntu 22.04 X11, we recorded a click
+in a field, the word `test` and a click on **Check text**. After restarting
+Macroni, we dragged the end handle in Studio to keep the letters and exclude
+the button. Studio saved the end at 1,844 ms. Ctrl+R still sent the click
+at 2,193 ms. The practice window received the button click twice, once
+during recording and once during replay.
+
+Record again without the unwanted action. This test covered Ctrl+R in
+the AppImage with screen video off. The toolbar Play button, Debian package,
+Mac and Windows remain untested for this behavior.
+
+[Watch the trim and replay](https://www.macroni.app/demos/trim-018-appimage.mp4)
+or [inspect the event times and received clicks](https://www.macroni.app/demos/trim-018-appimage.json).
+
 ## Try it in a browser
 
 Save the [practice page](https://www.macroni.app/demos/macroni-replay-check.html)

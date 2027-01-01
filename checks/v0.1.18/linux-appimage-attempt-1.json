@@ -1,0 +1,57 @@
+{
+  "asset": "macroni-v0.1.18-linux-x64.AppImage",
+  "sha256": "a28bfc0c80dd7777a9e7d51e2681c5a1a089a67c13a49157c40deef330526850",
+  "os": "Ubuntu 22.04 x64",
+  "display": "Xvfb",
+  "source": "Summary from the test log and screen recording. The second run assertion failed before the normal report could be written.",
+  "button": "left",
+  "clicks_per_second": 1,
+  "target_events_from_start_ms": [
+    [
+      "press",
+      1,
+      3014
+    ],
+    [
+      "release",
+      1,
+      3024
+    ],
+    [
+      "press",
+      1,
+      4015
+    ],
+    [
+      "release",
+      1,
+      4015
+    ],
+    [
+      "press",
+      1,
+      5013
+    ],
+    [
+      "release",
+      1,
+      5023
+    ],
+    [
+      "press",
+      1,
+      6016
+    ],
+    [
+      "release",
+      1,
+      6016
+    ]
+  ],
+  "quiet_seconds_checked_after_first_stop": 5,
+  "expected_additional_clicks": 2,
+  "observed_additional_clicks": 0,
+  "second_attempt_timeout_seconds": 7,
+  "toolbar_at_end": "Stop clicking",
+  "result": "failed"
+}

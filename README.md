@@ -1,6 +1,8 @@
-# Macroni
+# Macroni mouse and keyboard macro recorder
 
 **Macroni is a no-code mouse and keyboard macro recorder for Mac, Windows and Linux X11.**
+The public beta is free to use with no account required. Future pricing may change.
+
 Record clicks, scrolling and keystrokes, edit the timeline in Studio and
 replay the sequence from the toolbar. For repeated clicks at a fixed rate,
 use the built-in [auto clicker](https://www.macroni.app/auto-clicker).
@@ -10,6 +12,11 @@ before clicking.
 [Download Macroni](https://www.macroni.app/download) ·
 [Learn how it works](https://www.macroni.app/learn) ·
 [Changelog](https://www.macroni.app/changelog)
+
+**Using v0.1.17?** Update to [v0.1.18](https://github.com/leftautomated/macroni/releases/tag/v0.1.18)
+or later before replaying a recording. In v0.1.17, replaying the shortcut
+used to stop recording could start a new recording and capture later keystrokes.
+Use Settings → Software Update or the download link above.
 
 ## Platforms
 
@@ -34,15 +41,14 @@ and open it in a browser. Use a scratch window and keep it in place.
 2. Wait three seconds and stop recording. The field should be empty again.
 3. Play the recording. Stop as soon as the counter reaches two or if a click misses.
 
-In [our Microsoft Edge test](https://www.macroni.app/guides/record-and-replay#did-the-recording-work-in-a-browser),
-the signed Windows app repeated both clicks and the word `test` with the
-HTML file open offline. The Windows Server 2025 host remained online.
+Check that both recording and playback are off before switching windows.
+Repeated clicks use the recorded positions. A moved window can put an
+unrelated button under the pointer.
 
-We also tested this sequence in native practice windows with v0.1.17 on Apple
-silicon and Intel Macs, Windows Server 2025 and Ubuntu 22.04 with X11.
-We made a separate recording on each virtual desktop. These tests used
-synthetic input and fixed window positions.
-[Compare results and inspect event logs](https://www.macroni.app/macro-recorder#how-we-tested-keyboard-and-mouse-replay).
+In our [v0.1.18 replay tests](checks/v0.1.18/README.md), the Windows app
+repeated the two clicks and the word `test` in Microsoft Edge with the
+browser context offline. The guide includes results for both Mac builds
+and both Linux packages, plus a Linux auto clicker restart failure.
 
 ## Install on Mac with Homebrew
 

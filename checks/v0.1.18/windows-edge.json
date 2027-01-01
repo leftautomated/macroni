@@ -1,0 +1,59 @@
+{
+  "asset": "macroni-v0.1.18-windows-x64-setup.exe",
+  "sha256": "1289d8fd4710ba340b0f7d70f8f7d35d738870c3832b2dde3813db9d12ed89f7",
+  "runner": "windows-2025",
+  "windows_build": 26100,
+  "video_capture": false,
+  "saved_event_types": [
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyPress",
+    "KeyPress",
+    "KeyCombo",
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease"
+  ],
+  "received_clicks_and_field_values": [
+    [
+      "word",
+      ""
+    ],
+    [
+      "check",
+      "test"
+    ],
+    [
+      "word",
+      ""
+    ],
+    [
+      "check",
+      "test"
+    ]
+  ],
+  "practice_file": "macroni-replay-check.html",
+  "practice_sha256": "dfc82ff046fe40b7422077039a789831355a05b5da7b8f06aa049a0340466e18",
+  "browser": "Microsoft Edge 159.0.4402.55",
+  "browser_context_offline": true,
+  "page_requests_other_than_file": 0,
+  "matches_after_recording": 1,
+  "matches_after_playback": 2,
+  "unchanged_seconds_after_stop": 8
+}

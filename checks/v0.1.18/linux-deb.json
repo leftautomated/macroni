@@ -1,0 +1,53 @@
+{
+  "asset": "macroni-v0.1.18-linux-x64.deb",
+  "sha256": "8c862a30a5b0265d337f0bb8fed014e3fbe3ffb5d04e67773d06b2c94545a34b",
+  "saved_event_types": [
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyPress",
+    "KeyPress",
+    "KeyCombo",
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease"
+  ],
+  "received_clicks_and_field_values": [
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ],
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ]
+  ],
+  "network_interfaces": [
+    "lo"
+  ],
+  "os": "Ubuntu 22.04 x64",
+  "display": "Xvfb",
+  "fresh_profile": true,
+  "restarted_before_playback": true,
+  "screen_video": false
+}

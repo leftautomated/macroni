@@ -1,0 +1,115 @@
+{
+  "asset": "macroni-v0.1.18-linux-x64.AppImage",
+  "sha256": "a28bfc0c80dd7777a9e7d51e2681c5a1a089a67c13a49157c40deef330526850",
+  "saved_event_types": [
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyPress",
+    "KeyPress",
+    "KeyCombo",
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease"
+  ],
+  "received_clicks_and_field_values": [
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ],
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ]
+  ],
+  "os": "Ubuntu 22.04 x64",
+  "display": "Xvfb",
+  "clicker": {
+    "button": "left",
+    "clicks_per_second": 1,
+    "quiet_seconds_after_stop": 5,
+    "second_start_ms": 12059,
+    "target_events_from_start_ms": [
+      [
+        "press",
+        1,
+        3016
+      ],
+      [
+        "release",
+        1,
+        3016
+      ],
+      [
+        "press",
+        1,
+        4019
+      ],
+      [
+        "release",
+        1,
+        4019
+      ],
+      [
+        "press",
+        1,
+        5015
+      ],
+      [
+        "release",
+        1,
+        5015
+      ],
+      [
+        "press",
+        1,
+        6019
+      ],
+      [
+        "release",
+        1,
+        6019
+      ],
+      [
+        "press",
+        1,
+        15072
+      ],
+      [
+        "release",
+        1,
+        15083
+      ],
+      [
+        "press",
+        1,
+        16072
+      ],
+      [
+        "release",
+        1,
+        16083
+      ]
+    ]
+  }
+}

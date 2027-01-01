@@ -1,0 +1,138 @@
+{
+  "asset": "macroni-v0.1.18-windows-x64-setup.exe",
+  "sha256": "1289d8fd4710ba340b0f7d70f8f7d35d738870c3832b2dde3813db9d12ed89f7",
+  "runner": "windows-2025",
+  "windows_build": 26100,
+  "video_capture": false,
+  "saved_event_types": [
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "KeyPress",
+    "KeyRelease",
+    "MouseMove",
+    "ButtonPress",
+    "ButtonRelease",
+    "KeyPress",
+    "KeyPress",
+    "KeyPress",
+    "KeyCombo",
+    "KeyRelease",
+    "KeyRelease",
+    "KeyRelease"
+  ],
+  "received_clicks_and_field_values": [
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ],
+    [
+      "field",
+      ""
+    ],
+    [
+      "button",
+      "test"
+    ]
+  ],
+  "clicker": {
+    "button": "left",
+    "clicks_per_second": 1,
+    "runs": [
+      {
+        "clicks": 4,
+        "commands_so_far": [
+          "start_clicker",
+          "stop_clicker"
+        ],
+        "quiet_seconds_after_stop": 5
+      },
+      {
+        "clicks": 2,
+        "commands_so_far": [
+          "start_clicker",
+          "stop_clicker",
+          "start_clicker",
+          "stop_clicker"
+        ],
+        "quiet_seconds_after_stop": 5
+      }
+    ],
+    "target_events_ms_from_before_first_control_lookup": [
+      [
+        "press",
+        1,
+        3735
+      ],
+      [
+        "release",
+        1,
+        3735
+      ],
+      [
+        "press",
+        1,
+        4719
+      ],
+      [
+        "release",
+        1,
+        4735
+      ],
+      [
+        "press",
+        1,
+        5703
+      ],
+      [
+        "release",
+        1,
+        5703
+      ],
+      [
+        "press",
+        1,
+        6703
+      ],
+      [
+        "release",
+        1,
+        6703
+      ],
+      [
+        "press",
+        1,
+        16563
+      ],
+      [
+        "release",
+        1,
+        16563
+      ],
+      [
+        "press",
+        1,
+        17547
+      ],
+      [
+        "release",
+        1,
+        17547
+      ]
+    ],
+    "start_enabled_after_second_stop": true
+  }
+}

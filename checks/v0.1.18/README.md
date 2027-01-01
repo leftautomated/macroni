@@ -108,3 +108,22 @@ Use a [practice counter](https://www.macroni.app/auto-clicker#count-test-clicks)
 first. If the toolbar and counter disagree, keep the pointer over a harmless
 area and quit the app. These tests do not establish a failure rate on
 physical desktops or explain what happens on other operating systems.
+
+## Windows recorder and auto clicker
+
+In [one Windows Server 2025 session](windows-clicker.json), the signed
+x64 installer and installed executable passed Authenticode verification.
+We recorded two clicks and the word `test`, cleared the field, replayed
+the macro and stopped it. The practice form received the same values both
+times. We then opened the auto clicker in the same toolbar and selected
+one left click per second.
+
+A separate counter received four clicks, then two after restarting the
+clicker. Within each run, the gaps between presses were 984 to 1,000 ms.
+The pointer returned to the target after each stop. The count held for
+five seconds both times, and **Start clicking** was enabled after the
+second stop. The timestamps start before looking up the first control,
+so the first timestamp includes test setup time.
+
+This was a simulated test with video capture off on Windows Server 2025
+build 26100. We did not test Windows 11, other rates or other mouse buttons.

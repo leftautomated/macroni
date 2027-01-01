@@ -3,7 +3,7 @@
 We tested the [published installers](https://github.com/leftautomated/macroni/releases/tag/v0.1.18)
 on January 1, 2027. These are first-party checks with simulated input in
 disposable desktops. We used a separate recording per machine, kept the
-target in the same position and used only the sample word `test`.
+target in the same position and used synthetic values.
 The reports include SHA-256 hashes for comparison with the release assets.
 
 ## Try it in a browser
@@ -21,6 +21,24 @@ and open it in a scratch window. Keep the toolbar beside the form.
 clicks and the exact word again on playback. The count stayed at 2 for
 eight seconds after stopping. The browser context was offline and loaded
 only the local file. The host was online. We did not test Windows 11 in this run.
+
+## Copy and paste a changing value
+
+We recorded shortcuts while the source read `BOX-17`, then changed it to
+`BOX-204`. Before each pass, the destination read `replace me` and the
+clipboard held `unused`. Replay pasted **BOX-204** on all five builds.
+The destination and clipboard still held that value eight seconds after Stop.
+
+| Desktop and observations | What worked in the practice window |
+| --- | --- |
+| Mac [Apple silicon](https://www.macroni.app/demos/copy-018-mac-arm64.json) and [Intel](https://www.macroni.app/demos/copy-018-mac-x86_64.json) | Command+A, Command+C, then Command+A and Command+V in the destination. We had to enable the standard editing shortcuts in our form first. |
+| [Windows Server 2025](https://www.macroni.app/demos/copy-018-windows.json) | The same sequence using Ctrl. We did not check Windows 11. |
+| Ubuntu 22.04 X11 [AppImage](https://www.macroni.app/demos/copy-018-appimage.json) and [Debian package](https://www.macroni.app/demos/copy-018-deb.json) | Pasting initially inserted the number into the old text. We used Ctrl+A to select it, then Backspace before Ctrl+V. |
+
+These were native practice forms with screen video off. We made separate
+recordings on each desktop. File compatibility across systems is untested.
+To [try a browser version](https://www.macroni.app/macro-recorder#try-copying-a-changing-value),
+save your clipboard contents first and use only the sample values.
 
 ## Can the stop shortcut start another recording?
 

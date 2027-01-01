@@ -31,6 +31,15 @@ On Mac, setup requires Accessibility and Screen Recording permissions even
 when video is off. Recording and replay run locally. The app checks for updates
 at startup. [How recording, OCR and sharing use your data](https://www.macroni.app/privacy).
 
+### Can I reuse the same recording on a different operating system?
+
+Record the task on each computer. In v0.1.18 the toolbar saves recordings
+locally and has no command to import a recording file. Studio’s **Import link**
+previews shared macro rules and actions. Running those rules requires macOS.
+
+[Compare the five copy and paste tests](checks/v0.1.18/README.md#copy-and-paste-a-changing-value).
+Each desktop replayed its own shortcuts to copy a new order number.
+
 ## Try a recording
 
 Open the [typing exercise](https://www.macroni.app/guides/record-and-replay#test-a-recording)

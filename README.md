@@ -22,7 +22,10 @@ Read about [privacy and recording](https://www.macroni.app/privacy).
 
 ## Learn Macroni
 
-- [Record and replay a mouse and keyboard macro](https://www.macroni.app/guides/record-and-replay)
+- [Compare desktop recording features and keyboard shortcuts](https://www.macroni.app/macro-recorder#which-features-work-on-each-platform)
+- [Choose a Mac installer and set up recording permissions](https://www.macroni.app/macro-recorder/mac)
+- [Test a recording by typing a sample word and checking the result](https://www.macroni.app/guides/record-and-replay#test-a-recording)
+- [Try the built-in auto clicker on a click counter](https://www.macroni.app/auto-clicker#count-test-clicks)
 - [Watch Studio attach a recorded click to “Export finished”](https://www.macroni.app/guides/ocr-automation#demo)
 - [Watch Studio connect two screen-aware rules](https://www.macroni.app/screen-aware-automation#demo)
 - [Check Linux X11 support and choose an installer](https://www.macroni.app/macro-recorder/linux)

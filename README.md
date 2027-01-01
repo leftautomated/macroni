@@ -28,7 +28,7 @@ the Apple silicon or Intel disk image and checks its SHA-256 digest.
 
 For a fresh installation, review the [cask](Casks/macroni.rb), then add this
 repository and install Macroni. If you already installed Macroni from a disk
-image, use Settings → Updates in the app to keep that copy current.
+image, use Settings → Software Update in the app to keep that copy current.
 
 ```sh
 brew tap leftautomated/macroni https://github.com/leftautomated/macroni.git
